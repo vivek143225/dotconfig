@@ -1,6 +1,6 @@
 ## Required Packages
 ```
-sudo pacman -S --needed zsh man  brightnessctl pacman-contrib feh ly usbutils git wget niri awww  polkit hyprpolkitagent fuzzel alacritty wofi  nwg-look nwg-displays ncdu network-manager-applet pavucontrol blueman file-roller nautilus librewolf papirus-icon-theme noto-fonts-emoji ttf-meslo-nerd libnotify swaync mission-center udisks2 vlc mpv celluloid gedit viewnior
+sudo pacman -S --needed zsh man  brightnessctl pacman-contrib feh ly usbutils git wget niri awww  polkit hyprpolkitagent fuzzel alacritty nwg-look nwg-displays ncdu network-manager-applet pavucontrol blueman file-roller nautilus librewolf papirus-icon-theme noto-fonts-emoji ttf-meslo-nerd libnotify swaync mission-center udisks2 vlc mpv celluloid gedit viewnior
 ```
 ## PARU
 
