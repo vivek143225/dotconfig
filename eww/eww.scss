@@ -1,0 +1,113 @@
+$bg: #1F1E25;
+$fg: #cdd6f4;
+
+* {
+  all: unset;
+  font-family: "MesloLGLDZ Nerd Font Regular", monospace;
+  font-size: 16px;
+}
+
+.bar {
+  background: $bg;
+  color: $fg;
+  min-height: 50px;
+  border-radius: 999px;
+}
+
+@mixin cc-glass {
+  color: rgba(255, 255, 255, 0.92);
+  background-image: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.17) 0%,
+    rgba(255, 255, 255, 0.08) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.24),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.22),
+    0 2px 6px rgba(0, 0, 0, 0.3);
+  transition: background-image 150ms ease, border-color 150ms ease, box-shadow 150ms ease, color 150ms ease;
+}
+
+@mixin cc-glass-hover {
+  color: #ffffff;
+  background-image: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.25) 0%,
+    rgba(255, 255, 255, 0.14) 100%
+  );
+  border-color: rgba(255, 255, 255, 0.24);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.34),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.18),
+    0 3px 8px rgba(0, 0, 0, 0.35);
+}
+
+@mixin cc-glass-active {
+  background-image: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.07) 0%,
+    rgba(255, 255, 255, 0.13) 100%
+  );
+  border-color: rgba(255, 255, 255, 0.18);
+  box-shadow:
+    inset 0 1px 3px rgba(0, 0, 0, 0.36),
+    0 1px 2px rgba(0, 0, 0, 0.22);
+}
+
+.ws {
+  @include cc-glass;
+  margin: 7px 3px 7px 7px;
+  padding: 0 8px;
+}
+
+.ws-wrap:hover .ws {
+  @include cc-glass-hover;
+}
+
+.dot {
+  min-width: 24px;
+  min-height: 24px;
+  margin: 0 2px;
+  padding: 0;
+  border-radius: 999px;
+  color: rgba(255, 255, 255, 0.85);
+  transition: background-color 150ms ease, color 150ms ease, box-shadow 150ms ease, opacity 150ms ease;
+
+  &.empty { opacity: 0.45; }
+
+  &:hover {
+    opacity: 1;
+    background-color: rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+  }
+
+  &.active {
+    opacity: 1;
+    background-color: rgba(255, 255, 255, 0.92);
+    color: $bg;
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 1),
+      0 1px 4px rgba(0, 0, 0, 0.35);
+  }
+}
+
+.pill {
+  @include cc-glass;
+  margin: 7px 3px;
+  padding: 0 12px;
+  font-size: 14px;
+  font-weight: 600;
+
+  &:hover  { @include cc-glass-hover; }
+  &:active { @include cc-glass-active; }
+}
+
+.tray { margin: 0 6px; }
+
+.clock {
+  font-size: 15px;
+  margin: 7px 7px 7px 3px;
+  padding: 0 14px;
+}
