@@ -1,11 +1,20 @@
-## PARU
-```
-sudo pacman -S --needed base-devel git && git clone https://aur.archlinux.org/paru.git && cd paru && makepkg -si
-```
 ## Required Packages
 ```
-paru -S --needed zsh man  brightnessctl pacman-contrib feh ly usbutils git wget fileroller niri awww fuzzel alacritty waybar wofi wlogout nwg-look nwg-displays ncdu network-manager-applet pavucontrol blueman file-roller nautilus zen-browser-bin polkit-gnome papirus-icon-theme wev noto-fonts-emoji lohit-fonts ttf-meslo-nerd libnotify swaync mission-center udisks2 vlc localsend-bin brave-bin mpv celluloid gedit viewnior hyprpicker
+sudo pacman -S --needed zsh man  brightnessctl pacman-contrib feh ly usbutils git wget niri awww  polkit hyprpolkitagent fuzzel alacritty wofi  nwg-look nwg-displays ncdu network-manager-applet pavucontrol blueman file-roller nautilus librewolf papirus-icon-theme noto-fonts-emoji ttf-meslo-nerd libnotify swaync mission-center udisks2 vlc mpv celluloid gedit viewnior
 ```
+## PARU
+
+```
+sudo pacman -S --needed base-devel git && git clone https://aur.archlinux.org/paru.git && cd paru && makepkg -si
+
+```
+## AUR Packages
+```
+paru -S --needed  localsend-bin brave-bin wlogout lohit-fonts
+```
+## Bar
+[eww](https://github.com/elkowar/eww)
+
 ## Colour picker
 ```
 sudo pacman -S sway-contrib grim slurp imagemagick wl-clipboard
